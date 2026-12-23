@@ -47,7 +47,8 @@
         "--filesystem=xdg-run/pipewire-0",
         "--filesystem=xdg-run/gvfsd",
         "--filesystem=home",
-        "--filesystem=xdg-download"
+        "--filesystem=xdg-download",
+        "--filesystem=/run/.heim_org.h5l.kcm-socket"
     ],
     "modules": [
         "shared-modules/libappindicator/libappindicator-gtk3-12.10.json",
